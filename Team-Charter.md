@@ -1,9 +1,9 @@
 # 1) Team Members
-### ## * Jente Geerts -> Product Owner
-### ## * Kyan Decerf -> Scrum Master
-### ## * Victor de le Hoye
-### ## * Gunnar Waem
-### ## * Jonas Blommaert
+###  * Jente Geerts -> Product Owner
+###  * Kyan Decerf -> Scrum Master
+###  * Victor de le Hoye
+###  * Gunnar Waem
+###  * Jonas Blommaert
 
 # 2) Expectations/Team values
 ### * Praatlimiet opstellen
