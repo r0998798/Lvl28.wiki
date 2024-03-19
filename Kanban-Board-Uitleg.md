@@ -1,4 +1,4 @@
-# Kanban Board Uitleg
+
 
 ## 4 kolommen
  Op elke kolom staat een limiet bovenaan.
