@@ -13,12 +13,16 @@
    - Welke verdiepen we in
    - Info verzamelen ( zie "Specifieke AI pagina")
 
+***
+
 ## Home pagina (index.html)
 *  Header
 *  info over doel van de site
     - De vlaamse overheid/ gemeenteraad van een willekeurige gemeente. Weet erg weinig over AI maar wil het wel als een onderdeel van hun website.
 *  Info over Lvl28
 *  Footer
+
+***
 
 ## Algemene pagina (AIList.html)
 * Header
@@ -27,6 +31,8 @@
    - Naam specifieke AI
    - Korte samenvatting wat AI kan
 * Footer
+
+***
 
 ## Specifieke AI pagina (<AInaam.html>) **MAAKT GEBRUIK VAN DE TEMPLATE**
 * Header exclusief banner
@@ -38,7 +44,9 @@
    - Sinds wanneer bestaat deze?
    - Laatste updates?
    - Extra info?
- ### Hiervan komen de AI's dat op de website gaan staan wel als aparte taken op het kanban bord eens de lijst met de AI's is opgesteld 
+>  Hiervan komen de AI's dat op de website gaan staan wel als aparte taken op het kanban bord eens de lijst met de AI's is opgesteld 
+
+***
 
 ## Kostprijs berekening
 * Samenzitten voor een bespreking voor de geschatte kostprijs die we kunnen voorleggen aan de klant
