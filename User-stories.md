@@ -38,6 +38,7 @@
    - Sinds wanneer bestaat deze?
    - Laatste updates?
    - Extra info?
+--- Hiervan komen de AI's dat op de website gaan staan wel als aparte taken op het kanban bord eens de lijst met de AI's is opgesteld ---
 
 ## Kostprijs berekening
 * Samenzitten voor een bespreking voor de geschatte kostprijs die we kunnen voorleggen aan de klant
