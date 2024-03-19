@@ -28,7 +28,7 @@
    - Korte samenvatting wat AI kan
 * Footer
 
-## Specifieke AI pagina (<AInaam.html>)
+## Specifieke AI pagina (<AInaam.html>) **MAAKT GEBRUIK VAN DE TEMPLATE**
 * Header exclusief banner
 * Logo specifieke AI
 * Naam specifieke AI
@@ -38,3 +38,6 @@
    - Sinds wanneer bestaat deze?
    - Laatste updates?
    - Extra info?
+
+## Kostprijs berekening
+* Samenzitten voor een bespreking voor de geschatte kostprijs die we kunnen voorleggen aan de klant
