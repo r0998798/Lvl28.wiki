@@ -18,14 +18,14 @@ geen backend (statische website),
 zo responsief mogelijk (pc, tablet, gsm,...)
 
 ## Feedback eerste demo
--Nieuwe pagina met een formulier waar er een lijst is van AI's waar je je kan inschrijven voor een opleiding ervan.
--Logo beter verwerken, kleuren van logo laten terugkomen.
--Lijst van toepassingen van AI aanpassesn zodat er geen nummers te zien zijn.
--Op de homepage een paragraaf toevoegen over wie we zijn en wat ons doel is.
--Socials (insta, ucll.be) + logo toevoegen in footer.
--Nieuwsbrief in footer weglaten.
--Tekstblokken op mobile gecentreerd uitlijnen en spacing verbeteren.
--Werkende database (optioneel)
+- Nieuwe pagina met een formulier waar er een lijst is van AI's waar je je kan inschrijven voor een opleiding ervan.
+- Logo beter verwerken, kleuren van logo laten terugkomen.
+- Lijst van toepassingen van AI aanpassesn zodat er geen nummers te zien zijn.
+- Op de homepage een paragraaf toevoegen over wie we zijn en wat ons doel is.
+- Socials (insta, ucll.be) + logo toevoegen in footer.
+- Nieuwsbrief in footer weglaten.
+- Tekstblokken op mobile gecentreerd uitlijnen en spacing verbeteren.
+- Werkende database (optioneel)
 
 
 # Deadlines
